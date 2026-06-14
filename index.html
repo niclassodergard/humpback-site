@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Humpback — a native Sonos controller for Apple Music</title>
+  <meta name="description" content="A beautiful, native Sonos controller for iPhone and iPad — built around Apple Music.">
+  <meta property="og:title" content="Humpback">
+  <meta property="og:description" content="A beautiful, native Sonos controller for iPhone and iPad — built around Apple Music.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="hero.jpeg">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #0b0b0d;
+      color: #e7e7ea;
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: #6db3ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+    /* Hero */
+    header.hero {
+      text-align: center;
+      padding: 88px 24px 64px;
+      background:
+        radial-gradient(1100px 480px at 50% -10%, rgba(109,179,255,0.16), transparent 60%),
+        radial-gradient(800px 400px at 80% 0%, rgba(180,109,255,0.10), transparent 55%);
+    }
+    .logo {
+      font-size: 3.2rem;
+      margin: 0 0 12px;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+    }
+    .tagline {
+      font-size: 1.35rem;
+      line-height: 1.4;
+      color: #f0f0f3;
+      max-width: 540px;
+      margin: 0 auto 20px;
+      letter-spacing: -0.01em;
+    }
+    .lede {
+      font-size: 1.05rem;
+      color: #aeaeb6;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 13px 22px;
+      border: 1px solid #2d2d35;
+      border-radius: 12px;
+      background: #16161a;
+      color: #8a8a91;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .hero-shot {
+      margin-top: 48px;
+    }
+    .hero-shot img {
+      width: 100%;
+      max-width: 980px;
+      height: auto;
+      border-radius: 16px;
+      border: 1px solid #22222a;
+      box-shadow: 0 30px 80px -30px rgba(0,0,0,0.8);
+    }
+
+    /* Sections */
+    section { padding: 56px 0; border-top: 1px solid #1c1c21; }
+    h2 { font-size: 1.4rem; margin: 0 0 24px; letter-spacing: -0.01em; }
+
+    .why p { color: #c9c9cf; margin: 0 0 14px; }
+
+    .features { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
+    .features li {
+      background: #131317;
+      border: 1px solid #22222a;
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .features .emoji { font-size: 1.3rem; margin-right: 8px; }
+    .features strong { color: #f0f0f3; }
+    .features span.desc { color: #aeaeb6; }
+
+    .meta-grid { display: grid; gap: 28px; grid-template-columns: 1fr 1fr; }
+    @media (max-width: 560px) { .meta-grid { grid-template-columns: 1fr; } }
+    .meta-grid ul { margin: 0; padding-left: 18px; color: #c9c9cf; }
+    .meta-grid h2 { font-size: 1.15rem; }
+    .meta-grid p { color: #c9c9cf; margin: 0; }
+
+    footer {
+      text-align: center;
+      padding: 48px 24px 72px;
+      border-top: 1px solid #1c1c21;
+      color: #6b6b72;
+      font-size: 0.85rem;
+    }
+    footer .links { margin-bottom: 16px; }
+    footer .links a { margin: 0 10px; color: #9a9aa2; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1 class="logo">Humpback</h1>
+      <p class="tagline">A beautiful, native Sonos controller for iPhone and iPad — built around Apple Music.</p>
+      <p class="lede">Browse the Apple Music catalog and your personal library, favorite the
+      tracks and albums you love, and play it all through the Sonos speakers on your network.
+      No clutter, no accounts, no cloud — just your music and your speakers.</p>
+      <span class="badge">Coming soon to the App Store</span>
+    </div>
+    <div class="hero-shot">
+      <img src="hero.jpeg" alt="Humpback running on iPad — speaker groups, Now Playing, and Apple Music recommendations side by side." width="1180" height="809">
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="why">
+      <h2>Why Humpback?</h2>
+      <p>The primary reason this app exists is because the real Sonos app is very limited
+      when it comes to Apple Music integration.</p>
+      <p>It is built for the author&rsquo;s usage pattern, but it may be of interest to others as well.</p>
+    </section>
+
+    <section>
+      <h2>Features</h2>
+      <ul class="features">
+        <li><span class="emoji">🎵</span><strong>Apple Music, native</strong> — <span class="desc">browse the catalog, your library, and search, powered by MusicKit</span></li>
+        <li><span class="emoji">🔊</span><strong>Direct Sonos control</strong> — <span class="desc">discovers and plays to your speakers over the local network</span></li>
+        <li><span class="emoji">❤️</span><strong>Favorites</strong> — <span class="desc">love tracks and albums straight into your Apple Music library</span></li>
+        <li><span class="emoji">🎨</span><strong>Immersive Now Playing</strong> — <span class="desc">a full-screen hero experience where album art drives the ambient color</span></li>
+        <li><span class="emoji">📱</span><strong>iPhone &amp; iPad</strong> — <span class="desc">a native SwiftUI app designed for both</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="meta-grid">
+        <div>
+          <h2>Privacy</h2>
+          <p>Humpback has no backend, no analytics, and no advertising. Everything happens
+          on your device and your local Wi-Fi network. See the full
+          <a href="privacy.html">Privacy Policy</a>.</p>
+        </div>
+        <div>
+          <h2>Requirements</h2>
+          <ul>
+            <li>iOS / iPadOS 18 or later</li>
+            <li>An Apple Music subscription</li>
+            <li>One or more Sonos speakers on your local network</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+    <div>Humpback is an independent app and is not affiliated with or endorsed by Apple or Sonos.</div>
+  </footer>
+</body>
+</html>
