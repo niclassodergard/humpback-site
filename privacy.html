@@ -22,6 +22,7 @@
     h2 { font-size: 1.15rem; margin: 36px 0 8px; letter-spacing: -0.01em; }
     .updated { color: #8a8a91; font-size: 0.9rem; margin: 0 0 32px; }
     p { margin: 0 0 14px; color: #c9c9cf; }
+    ul { margin: 0 0 14px; padding-left: 22px; color: #c9c9cf; }
     a { color: #6db3ff; text-decoration: none; }
     a:hover { text-decoration: underline; }
     .lede {
@@ -37,45 +38,76 @@
 <body>
   <main>
     <h1>Privacy Policy for Humpback</h1>
-    <p class="updated">Last updated: June 14, 2026</p>
+    <p class="updated">Last updated: December 25, 2026</p>
 
     <p>Humpback (&ldquo;the app&rdquo;) is a controller for Sonos speakers with Apple Music
     integration. This policy explains how the app handles your information.</p>
 
     <h2>The short version</h2>
-    <p class="lede">Humpback does not collect, store, or transmit your personal information to
-    the developer or any third party. The app has no backend servers, no
-    analytics, and no advertising. Everything the app does happens on your
-    device and your local Wi-Fi network.</p>
+    <p class="lede">Humpback has no accounts, no advertising, and no tracking
+    across other apps or websites. It controls your speakers directly over your
+    local network. To find and fix problems, the app sends diagnostic data to the
+    developer. That data includes things like room names, the names of music you
+    play, and what you search for. It is not sold or used for advertising.</p>
 
     <h2>Apple Music</h2>
     <p>Humpback uses Apple&rsquo;s MusicKit framework to let you browse the Apple Music
     catalog, access your music library, search, and mark favorites. This access
     is authorized by you through Apple and handled entirely on your device by
-    Apple&rsquo;s software. Humpback does not receive, store, or transmit a copy of
-    your Apple Music account, library, or listening history. Your use of Apple
+    Apple&rsquo;s software. Humpback does not receive your Apple Account
+    details and does not copy your library to the developer. The names of music you
+    search for, open, or play can appear in the diagnostic data described below. Your use of Apple
     Music is governed by <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s Privacy Policy</a>.</p>
 
     <h2>Local network access</h2>
     <p>Humpback discovers and controls Sonos speakers on your local Wi-Fi network
     using standard local networking protocols. Communication occurs directly
-    between your device and your speakers on your own network. This information
-    is not sent to the developer or any external server.</p>
+    between your device and your speakers on your own network. Speaker and
+    room names and local network addresses can appear in the diagnostic data
+    described below.</p>
+
+    <h2>Diagnostic data</h2>
+    <p>The app automatically sends logs and performance data to the developer. They
+    are used to diagnose errors and see how well the app works. They can include:</p>
+    <ul>
+      <li>room and speaker names, and the speakers&rsquo; local network addresses</li>
+      <li>titles, artists, and identifiers of songs, albums, and playlists you open,
+      play, or add to a queue</li>
+      <li>text you type in search</li>
+      <li>actions in the app, such as starting playback or grouping rooms, with
+      timings and error messages</li>
+      <li>device model, operating system version, and app version</li>
+      <li>a random identifier for each installation and for each launch. They are
+      created by the app and are not your Apple Account or an advertising identifier</li>
+    </ul>
+    <p>This data is sent over an encrypted connection and stored with Grafana Cloud,
+    a service run by Grafana Labs, on the developer&rsquo;s behalf. As with any
+    internet connection, the service can see the IP address the data is sent from.
+    See the <a href="https://grafana.com/legal/privacy-policy/">Grafana Labs Privacy Policy</a>.</p>
+
+    <h2>Stations and Last.fm</h2>
+    <p>When you start a station from a song, the app sends that song&rsquo;s title and
+    artist to Last.fm to find similar music. No Last.fm account is used. See the
+    <a href="https://www.last.fm/legal/privacy">Last.fm Privacy Policy</a>.</p>
 
     <h2>Data stored on your device</h2>
     <p>To remember your speakers between launches, Humpback stores a local cache
     on your device that may include speaker names, local network addresses, and
-    device identifiers for the speakers you use. This information remains on your
-    device, is never transmitted off it, and is removed when you delete the app.</p>
+    device identifiers for the speakers you use. This cache is
+    removed when you delete the app from your iPhone or iPad. Diagnostic data
+    that could not be sent is also kept on the device for up to about a day so it can
+    be sent later. Speaker names and addresses can also be part of the diagnostic data
+    described above.</p>
 
     <h2>Information we do not collect</h2>
-    <p>Humpback does not collect or process: your name, email, contacts, location,
-    advertising identifiers, usage analytics, or crash data. The app contains no
-    third-party analytics or advertising software.</p>
+    <p>Humpback does not ask for or collect your email address, contacts, precise
+    location, or advertising identifiers, and it contains no advertising software. If
+    you put your name in a room or playlist name, it can appear in the diagnostic
+    data.</p>
 
     <h2>Children&rsquo;s privacy</h2>
-    <p>Humpback does not knowingly collect any personal information from anyone,
-    including children under 13.</p>
+    <p>Humpback is not directed at children, and the developer does not knowingly
+    collect personal information from children under 13.</p>
 
     <h2>Changes to this policy</h2>
     <p>If this policy changes, the updated version will be posted at this URL with a
