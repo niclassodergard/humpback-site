@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Humpback — a native Sonos controller for Apple Music</title>
-  <meta name="description" content="A beautiful, native Sonos controller for iPhone and iPad — built around Apple Music.">
+  <meta name="description" content="A beautiful, native Sonos controller for iPhone, iPad and Mac — built around Apple Music.">
   <meta property="og:title" content="Humpback">
-  <meta property="og:description" content="A beautiful, native Sonos controller for iPhone and iPad — built around Apple Music.">
+  <meta property="og:description" content="A beautiful, native Sonos controller for iPhone, iPad and Mac — built around Apple Music.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="hero.jpeg">
+  <meta property="og:image" content="https://niclassodergard.github.io/humpback-site/images/ipad-home.jpg">
   <style>
     :root { color-scheme: dark; }
     * { box-sizing: border-box; }
@@ -75,6 +75,24 @@
       box-shadow: 0 30px 80px -30px rgba(0,0,0,0.8);
     }
 
+    /* Screenshots */
+    .shots { max-width: 1080px; margin: 0 auto; padding: 56px 24px; border-top: 1px solid #1c1c21; }
+    .shots h2 { text-align: center; margin: 0 0 24px; }
+    .shots h2:not(:first-child) { margin-top: 64px; }
+    .shots .row { display: grid; gap: 24px; }
+    .shots .phones { grid-template-columns: repeat(3, 1fr); max-width: 840px; margin: 0 auto; }
+    .shots .pair { grid-template-columns: 1fr 1fr; }
+    .shots figure { margin: 0; }
+    .shots img { display: block; width: 100%; height: auto; border: 1px solid #2a2a33; border-radius: 12px; }
+    .shots .phones img { border-radius: 12.7% / 5.86%; border: 5px solid #000; box-shadow: 0 0 0 1px #3a3a44; }
+    .shots figcaption { margin-top: 12px; text-align: center; color: #aeaeb6; font-size: 0.92rem; }
+    @media (max-width: 640px) {
+      .shots .pair { grid-template-columns: 1fr; }
+      .shots .phones { gap: 10px; }
+      .shots .phones img { border-width: 2px; }
+      .shots .phones figcaption { font-size: 0.78rem; }
+    }
+
     /* Sections */
     section { padding: 56px 0; border-top: 1px solid #1c1c21; }
     h2 { font-size: 1.4rem; margin: 0 0 24px; letter-spacing: -0.01em; }
@@ -113,16 +131,56 @@
   <header class="hero">
     <div class="wrap">
       <h1 class="logo">Humpback</h1>
-      <p class="tagline">A beautiful, native Sonos controller for iPhone and iPad — built around Apple Music.</p>
+      <p class="tagline">A beautiful, native Sonos controller for iPhone, iPad and Mac — built around Apple Music.</p>
       <p class="lede">Browse the Apple Music catalog and your personal library, favorite the
       tracks and albums you love, and play it all through the Sonos speakers on your network.
       No clutter, no accounts, no cloud — just your music and your speakers.</p>
       <span class="badge">Coming soon to the App Store</span>
     </div>
     <div class="hero-shot">
-      <img src="hero.jpeg" alt="Humpback running on iPad — Rooms with an expanded player, alongside Apple Music recommendations." width="1180" height="809">
+      <img src="images/ipad-home.jpg" alt="Humpback on iPad: the Kitchen room expanded into the full player, floating over Apple Music recommendations." width="2000" height="1500">
     </div>
   </header>
+
+  <div class="shots">
+    <h2>iPhone</h2>
+    <div class="row phones">
+      <figure>
+        <img src="images/iphone-rooms.jpg" alt="Rooms on iPhone, with Kitchen expanded into the full player." width="660" height="1434" loading="lazy">
+        <figcaption>Every room, one tap away</figcaption>
+      </figure>
+      <figure>
+        <img src="images/iphone-album.jpg" alt="An album page on iPhone, colored by its artwork." width="660" height="1434" loading="lazy">
+        <figcaption>Albums that fill the screen</figcaption>
+      </figure>
+      <figure>
+        <img src="images/iphone-queue.jpg" alt="The live queue for the Kitchen on iPhone." width="660" height="1434" loading="lazy">
+        <figcaption>The live queue</figcaption>
+      </figure>
+    </div>
+    <h2>iPad</h2>
+    <div class="row pair">
+      <figure>
+        <img src="images/ipad-album.jpg" alt="An album page on iPad next to the room cards." width="1600" height="1200" loading="lazy">
+        <figcaption>Pages take their color from the artwork</figcaption>
+      </figure>
+      <figure>
+        <img src="images/ipad-group.jpg" alt="Grouping the Kitchen with the Living Room on iPad." width="1600" height="1200" loading="lazy">
+        <figcaption>Group rooms in a tap</figcaption>
+      </figure>
+    </div>
+    <h2>Mac</h2>
+    <div class="row pair">
+      <figure>
+        <img src="images/mac-home.jpg" alt="The Home screen on Mac with room cards along the bottom." width="1280" height="800" loading="lazy">
+        <figcaption>Your rooms stay within reach</figcaption>
+      </figure>
+      <figure>
+        <img src="images/mac-album.jpg" alt="An album page on Mac." width="1280" height="800" loading="lazy">
+        <figcaption>The same album pages, in a window</figcaption>
+      </figure>
+    </div>
+  </div>
 
   <main class="wrap">
     <section class="why">
@@ -140,7 +198,7 @@
         <li><span class="emoji">🏠</span><strong>Rooms</strong> — <span class="desc">pick a room and its card expands in place into the full player, with album art driving the ambient color</span></li>
         <li><span class="emoji">📋</span><strong>Queue control</strong> — <span class="desc">view and edit the live queue, and add albums, playlists, or individual tracks without interrupting playback</span></li>
         <li><span class="emoji">❤️</span><strong>Favorites</strong> — <span class="desc">love tracks and albums straight into your Apple Music library</span></li>
-        <li><span class="emoji">📱</span><strong>iPhone &amp; iPad</strong> — <span class="desc">a native SwiftUI app designed for both</span></li>
+        <li><span class="emoji">📱</span><strong>iPhone, iPad &amp; Mac</strong> — <span class="desc">a native SwiftUI app designed for all three</span></li>
       </ul>
     </section>
 
@@ -155,7 +213,7 @@
         <div>
           <h2>Requirements</h2>
           <ul>
-            <li>iOS / iPadOS 18 or later</li>
+            <li>iOS / iPadOS 18 or later, or macOS 26 or later</li>
             <li>An Apple Music subscription</li>
             <li>One or more Sonos speakers on your local network</li>
           </ul>
